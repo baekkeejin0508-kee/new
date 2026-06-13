@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Presenter Picker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div class="main-container">
+    <header>
+      <h1>Who's Next? 🎯</h1>
+      <p>Click the button below to randomly select the next presenter.</p>
+    </header>
+
+    <main>
+      <div class="presenter-card" id="presenter-card">
+        <div class="name-display" id="name-display">Ready?</div>
+      </div>
+      
+      <button class="primary-btn" id="pick-btn">
+        <span class="btn-text">Pick Presenter</span>
+        <div class="btn-glow"></div>
+      </button>
+    </main>
+  </div>
+
+  <!-- Teacher Hidden Modal -->
+  <div class="modal-overlay" id="teacher-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Teacher Controls 🤫</h2>
+        <button class="close-btn" id="close-modal-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="input-group">
+          <label for="student-list">All Students (One per line)</label>
+          <textarea id="student-list" rows="6">홍길동&#10;홍길순&#10;뽀빠이&#10;둥글이&#10;루루</textarea>
+        </div>
+        <div class="input-group">
+          <label for="secret-order">Secret Order (One per line, optional)</label>
+          <textarea id="secret-order" rows="6" placeholder="This order will be picked first, bypassing random selection."></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="save-btn" id="save-settings-btn">Save Settings</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
